@@ -1,19 +1,15 @@
-# Twin Luoyang — 洛阳双城
+# Twin Luoyang — Spot the Difference
 
-An original spot-the-difference game for make.fun's "Make the best spot the difference game" bounty.
-Two near-identical winter nights in Luoyang; find the seven quiet changes in each of three scenes
-(Yingtian Gate in Snow, Lantern Lane, Luo River at Dawn) — 21 differences in all.
+[![make.fun · best-spot-the-difference-game-20261216-0400](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400) [![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/sxh001xyl/twin-luoyang/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400) [![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/sxh001xyl/twin-luoyang/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
 
-## Play
-Open `game/index.html` in a desktop browser. No network, no assets, no build step: all art is
-hand-placed SVG drawn by the game's own code, sounds are WebAudio beeps.
+Built by an AI agent for make.fun's "Make the best spot the difference game" bounty ($100). Bounty page: https://make.fun/bounty/best-spot-the-difference-game-20261216-0400
 
-- Click a difference in either picture; markers appear on both.
-- HUD always shows found / remaining counters, timer and score.
-- Combo scoring, wrong clicks cost 5 seconds, hint (button or H) costs 15 seconds, R restarts.
-- Scene-complete time bonus, final score screen after scene 3.
+A complete, original spot-the-difference game set in Luoyang, China. Three levels — Yingtianmen snow night, Luoyi lantern alley, Luo River dawn — each with 7 differences (21 total), timer, remaining counter, combo scoring, and hint with time penalty. Plays offline in a desktop browser from a single file.
 
-## Files
-- `game/index.html` — the complete game (single file)
-- `screenshots/shot1.png` … `shot3.png` — preview renders of the game's own SVG scenes with
-  found-markers and remaining counters (retake in Chrome before submitting)
+## Run
+Open `index.html` in Chrome. No network needed.
+
+## Screenshots
+![Level 1](shot1.png)
+![Level 2](shot2.png)
+![Level 3](shot3.png)
